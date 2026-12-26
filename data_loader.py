@@ -1,5 +1,4 @@
 import pandas as pd
-import openpyxl
 #IMPORTAMOS EL  EXCEL
 def load_data(ruta_excel):
     df=pd.read_excel(ruta_excel)
