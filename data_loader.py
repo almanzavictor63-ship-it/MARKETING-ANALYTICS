@@ -1,4 +1,3 @@
-from IPython.display import display
 import pandas as pd
 import openpyxl
 #IMPORTAMOS EL  EXCEL
