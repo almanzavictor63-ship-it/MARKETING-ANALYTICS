@@ -2,7 +2,7 @@ from data_loader import load_data
 from data_loader import validation_data
 from metrics import add_all_metrics
 from charts import graficos_vivos_roas, grafico_vivo_comparacion
-DATOS = r"C:\Users\Usuario\Desktop\PROYECTO MARKETING\campanas_marketing.xlsx"
+DATOS = r"campanas_marketing.xlsx"
 
 hojas = load_data(DATOS)
 Validacion = validation_data(hojas)
